@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GoogleLoginApp</string>
+    <string name="google_web_client_id">833792329713-9t4epi4v3hormn4s7d5d2384obbb82vc.apps.googleusercontent.com</string>
+    <style name="Theme.GoogleLoginApp" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
